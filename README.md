@@ -19,7 +19,7 @@ The LED mechanism is set up in such a manner that the light turns on only when t
 <img width="384" height="309" alt="electrical components" src="https://github.com/user-attachments/assets/064e3bde-943c-45ca-8873-ca4f44bfeb78" />
 
 
-These have been arranged in the battery bay.
+These have been arranged in the battery bay (the battery is housed within a battery holder which is then housed in a cavity inside the hilt (part 11). The LED also has a cavity where it is present. The parts are held together by pins and will be glued in place for additional support. The replaceable grips will be connected with velcro dots for ease in removal and replacement. 
 
 ## Exploded view and section analysis
 
