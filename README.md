@@ -21,6 +21,14 @@ The LED mechanism is set up in such a manner that the light turns on only when t
 
 These have been arranged in the battery bay.
 
+## Exploded view and section analysis
+
+You can find the exploded view and section analysis below, in order to view where the components are supposed to be located at 
+
+<img width="1344" height="264" alt="image" src="https://github.com/user-attachments/assets/ad424e3a-566e-4889-8b5f-c53892e31507" />
+
+
+
 ## <ins>Why was this project made?<ins>
 This project is partly a passion project for it is something I have always thought was a rather cool DIY idea. However, it was made as a submission for the Half Life event organised by HackClub.
 
