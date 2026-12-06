@@ -27,7 +27,7 @@ You can find the exploded view and section analysis below, in order to view wher
 
 <img width="1344" height="264" alt="image" src="https://github.com/user-attachments/assets/ad424e3a-566e-4889-8b5f-c53892e31507" />
 
-Exploded view[https://github.com/parv20250-dot/Light-saber-PA01/commit/2abccb052972d9d78f26b20e9463041c3c2815c7#diff-75b9cb069a3dd28a4d2c8f252652ed22e971eee57067ed253b0e59bcdec1191d]
+[Exploded view](https://github.com/parv20250-dot/Light-saber-PA01/commit/2abccb052972d9d78f26b20e9463041c3c2815c7#diff-75b9cb069a3dd28a4d2c8f252652ed22e971eee57067ed253b0e59bcdec1191d)
 
 
 
