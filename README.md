@@ -16,7 +16,8 @@ The above images are reference sketches that I made on Tinkercad, so as to visua
 
 The LED mechanism is set up in such a manner that the light turns on only when the button is pressed (this is done so as to save battery though the battery is removable having an on switch such that would allow it to be on indefinitely is not cost efficient, however the tactile button could be swapped for a flip switch). Below is a rough schematic of all the electrical components involved in the Light saber.
 
-<img width="384" height="309" alt="electrical components" src="https://github.com/user-attachments/assets/064e3bde-943c-45ca-8873-ca4f44bfeb78" />
+<img width="719" height="524" alt="Screenshot_2026-12-10-14-18-09-13_96b26121e545231a3c569311a54cda96" src="https://github.com/user-attachments/assets/5742119c-eee3-4a17-aea1-d5d0db080ed9" />
+
 
 
 These have been arranged in the battery bay (the battery is housed within a battery holder which is then housed in a cavity inside the hilt (part 11). The LED also has a cavity where it is present. The parts are held together by pins and will be glued in place for additional support. The replaceable grips will be connected with velcro dots for ease in removal and replacement. 
